@@ -1,25 +1,38 @@
 Big Data — Hadoop & Apache Pig
-Travaux pratiques de traitement et analyse de données massives réalisés sur environnement distribué Cloudera VM.
-Stack technique
+
+Ce repository contient des travaux pratiques réalisés sur un environnement distribué Cloudera VM, pour le traitement et l’analyse de données massives.
+
+🛠️ Stack technique
 
 Hadoop HDFS
+
 Apache Pig (Pig Latin)
+
 MapReduce
+
 Java (UDF)
+
 Python / Jython (UDF)
 
+📂 Travaux pratiques
 TP1 — Manipulation HDFS & MapReduce
 
 Configuration et manipulation du système de fichiers distribué HDFS
-Opérations de base : création, copie, suppression, rapatriement de fichiers
-Implémentation d'un job MapReduce pour le comptage de mots (Word Count)
-Analyse des logs d'un site web : nombre de visiteurs par page et par IP
+
+Opérations de base : création, copie, suppression et récupération de fichiers
+
+Implémentation d’un job MapReduce Word Count
+
+Analyse de logs web : nombre de visiteurs par page et par IP
 
 TP2 — Apache Pig
 
-Exercice 1 — Word Count : chargement, tokenisation, regroupement et comptage des occurrences de mots dans un fichier texte
-Exercice 2 — Anagrammes & Anacycliques : détection de groupes d'anagrammes à l'aide d'un UDF Java, puis recherche de paires anacycliques via un UDF Python
-Exercice 3 — Jointures : gestion de données relationnelles (clients/commandes) avec Inner Join, Left/Right/Full Outer Join
+Word Count : chargement, tokenisation, regroupement et comptage des mots
 
-Comptes rendus
-Les comptes rendus détaillés avec captures d'écran sont disponibles en PDF dans ce repo.
+Anagrammes & Anacycliques : détection de groupes d’anagrammes avec un UDF Java, recherche de paires anacycliques via UDF Python
+
+Jointures : gestion de données relationnelles (clients / commandes) avec Inner Join, Left / Right / Full Outer Join
+
+📄 Livrables
+
+Comptes rendus détaillés avec captures d’écran disponibles en PDF dans ce repository
